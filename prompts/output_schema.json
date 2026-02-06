@@ -1,0 +1,7 @@
+{
+    "company": "string | null",
+    "metric": "string | null",
+    "event": "string | null",
+    "time_constraints": "string | null",
+    "comparison_required": "boolean"
+  }
